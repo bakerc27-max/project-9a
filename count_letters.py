@@ -1,7 +1,7 @@
 # Author: Chloe Baker
 # GitHub username: bakerc27_max
 # Date: 05/27/2026
-# Description: Counts how many times each letter appears in a stringdef count_letters(input_text):
+# Description: Counts how many times each letter appears in a string
     
 def count_letters(input_text):
     """Return the letters and counts of each letter in a string."""
